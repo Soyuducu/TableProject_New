@@ -26,7 +26,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7919168757028977}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -60,7 +60,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -80,7 +80,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &1045151175453708676
 MonoBehaviour:
@@ -102,12 +102,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'TROLLSTIGEN
-
-'
+  m_text: "\u30C8\u30ED\u30EB\u30B9\u30C6\u30A3\u30FC\u30B2\u30F3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -131,15 +129,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -170,7 +168,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.966279, y: 2.4935334, z: 9.963616, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -5049,7 +5047,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -9943,7 +9941,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -9977,6 +9975,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3247996672676782615}
   - component: {fileID: 9120742802195046830}
+  - component: {fileID: 62735282274403000}
   m_Layer: 0
   m_Name: NORTH CAPE
   m_TagString: Untagged
@@ -9993,7 +9992,7 @@ Transform:
   m_GameObject: {fileID: 158705818423989608}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: -0.00218}
   m_LocalScale: {x: 0.024, y: 0.023999995, z: 0.023999995}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -10049,12 +10048,24 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 2.5, y: 0.5}
+  m_Size: {x: 2.5, y: 0.68174005}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &62735282274403000
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 158705818423989608}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &241351992757683090
 GameObject:
   m_ObjectHideFlags: 0
@@ -14958,7 +14969,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -15025,6 +15036,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1269898280686044870}
   - component: {fileID: 8687373106050776535}
+  - component: {fileID: 9030883242524440720}
   m_Layer: 0
   m_Name: NARVIK
   m_TagString: Untagged
@@ -15103,6 +15115,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &9030883242524440720
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 467782937307085666}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &590183583204312988
 GameObject:
   m_ObjectHideFlags: 0
@@ -15129,7 +15153,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 590183583204312988}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -15137,7 +15161,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.032, y: 0}
+  m_AnchoredPosition: {x: -0.03200084, y: 0.090833396}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &1228957120253051303
@@ -15163,7 +15187,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -15183,7 +15207,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &1404070042567696324
 MonoBehaviour:
@@ -15205,12 +15229,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'NORTH CAPE
-
-'
+  m_text: "Przyl\u0105dek P\xF3\u0142nocny"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
+  m_sharedMaterial: {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -15234,15 +15256,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -15273,7 +15295,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.968675, y: 2.4935334, z: 9.966897, w: 2.489507}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -20185,7 +20207,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -20252,8 +20274,9 @@ GameObject:
   m_Component:
   - component: {fileID: 4686916224984143122}
   - component: {fileID: 6768805274551335598}
+  - component: {fileID: 107396436119672237}
   m_Layer: 0
-  m_Name: JUTLAMANNEN
+  m_Name: JOTUNHEIMEN
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20320,7 +20343,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
-  m_Color: {r: 0.94117653, g: 0.94117653, b: 0.94117653, a: 1}
+  m_Color: {r: 0.9411765, g: 0.9411765, b: 0.9411765, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
@@ -20330,6 +20353,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &107396436119672237
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 911831372653236371}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &928241880038261856
 GameObject:
   m_ObjectHideFlags: 0
@@ -20340,6 +20375,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2265692341316199799}
   - component: {fileID: 2639725098808122957}
+  - component: {fileID: 1319884334267285949}
   m_Layer: 0
   m_Name: OSLO OPERA HOUSE
   m_TagString: Untagged
@@ -20356,7 +20392,7 @@ Transform:
   m_GameObject: {fileID: 928241880038261856}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.00039, y: 0, z: 0}
   m_LocalScale: {x: 0.024, y: 0.023999995, z: 0.023999995}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -20412,12 +20448,24 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 3.5, y: 0.5}
+  m_Size: {x: 4.1109276, y: 0.5}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &1319884334267285949
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 928241880038261856}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &1024905313849314090
 GameObject:
   m_ObjectHideFlags: 0
@@ -20428,6 +20476,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4557888745116927670}
   - component: {fileID: 9008077361440384371}
+  - component: {fileID: 2692575557522000541}
   m_Layer: 0
   m_Name: PULPIT ROCK
   m_TagString: Untagged
@@ -20444,7 +20493,7 @@ Transform:
   m_GameObject: {fileID: 1024905313849314090}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -0.00072, y: 0, z: 0}
   m_LocalScale: {x: 0.024, y: 0.023999995, z: 0.023999995}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -20500,12 +20549,24 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 2.7, y: 0.5}
+  m_Size: {x: 3.6216965, y: 0.5}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &2692575557522000541
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1024905313849314090}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &1116466578844550800
 GameObject:
   m_ObjectHideFlags: 0
@@ -25376,7 +25437,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -25476,6 +25537,7 @@ GameObject:
   m_Component:
   - component: {fileID: 958088919316105642}
   - component: {fileID: 1579783538174496483}
+  - component: {fileID: 2043196141824718301}
   m_Layer: 0
   m_Name: SVARTISEN
   m_TagString: Untagged
@@ -25492,7 +25554,7 @@ Transform:
   m_GameObject: {fileID: 1353485851997333789}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.00034, y: 0, z: 0}
   m_LocalScale: {x: 0.024, y: 0.023999995, z: 0.023999995}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -25544,16 +25606,28 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
-  m_Color: {r: 0.94117653, g: 0.94117653, b: 0.94117653, a: 1}
+  m_Color: {r: 0.9411765, g: 0.9411765, b: 0.9411765, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 2.3, y: 0.5}
+  m_Size: {x: 3.0634203, y: 0.5}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &2043196141824718301
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1353485851997333789}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &1651420841615479722
 GameObject:
   m_ObjectHideFlags: 0
@@ -25564,6 +25638,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6197544686961853309}
   - component: {fileID: 5181747395867148057}
+  - component: {fileID: 3378852202840387189}
   m_Layer: 0
   m_Name: ROCK ART IN ALTA
   m_TagString: Untagged
@@ -25580,7 +25655,7 @@ Transform:
   m_GameObject: {fileID: 1651420841615479722}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.00056, y: 0, z: -0.00298}
   m_LocalScale: {x: 0.024, y: 0.023999995, z: 0.023999995}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -25632,16 +25707,28 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
-  m_Color: {r: 0.94117653, g: 0.94117653, b: 0.94117653, a: 1}
+  m_Color: {r: 0.9411765, g: 0.9411765, b: 0.9411765, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 3.3, y: 0.5}
+  m_Size: {x: 3.825116, y: 0.88275194}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &3378852202840387189
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1651420841615479722}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &1655603043666169534
 GameObject:
   m_ObjectHideFlags: 0
@@ -25652,6 +25739,7 @@ GameObject:
   m_Component:
   - component: {fileID: 922173712712701578}
   - component: {fileID: 5674551079275088828}
+  - component: {fileID: 7095347511422955084}
   m_Layer: 0
   m_Name: JUTLAMANNEN
   m_TagString: Untagged
@@ -25720,7 +25808,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
-  m_Color: {r: 0.94117653, g: 0.94117653, b: 0.94117653, a: 1}
+  m_Color: {r: 0.9411765, g: 0.9411765, b: 0.9411765, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
@@ -25730,6 +25818,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &7095347511422955084
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1655603043666169534}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &1680650987472138556
 GameObject:
   m_ObjectHideFlags: 0
@@ -30699,7 +30799,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -35593,7 +35693,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -35627,6 +35727,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7218932727796988961}
   - component: {fileID: 6474803666361480718}
+  - component: {fileID: 7190141210324984249}
   m_Layer: 0
   m_Name: ATLANTIC OCEAN ROAD
   m_TagString: Untagged
@@ -35643,7 +35744,7 @@ Transform:
   m_GameObject: {fileID: 1925376320105223296}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.00392, y: 0, z: -0.00305}
   m_LocalScale: {x: 0.024, y: 0.023999995, z: 0.023999995}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -35699,12 +35800,24 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 4.1, y: 0.5}
+  m_Size: {x: 4.426366, y: 0.75388145}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &7190141210324984249
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1925376320105223296}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &1952099696694514394
 GameObject:
   m_ObjectHideFlags: 0
@@ -35715,6 +35828,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2077405918919811936}
   - component: {fileID: 1924886025375226154}
+  - component: {fileID: 4715275689122521948}
   m_Layer: 0
   m_Name: TROLLSTIGEN
   m_TagString: Untagged
@@ -35793,6 +35907,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &4715275689122521948
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1952099696694514394}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &1970048406341752025
 GameObject:
   m_ObjectHideFlags: 0
@@ -40663,7 +40789,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -40713,7 +40839,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2030164377885110027}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -40747,7 +40873,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -40767,7 +40893,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &9131654135501382047
 MonoBehaviour:
@@ -40789,12 +40915,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'NARVIK
-
-'
+  m_text: "\u30CA\u30EB\u30F4\u30A3\u30AF"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -40818,15 +40942,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -40857,7 +40981,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.978107, y: 2.4935334, z: 9.975112, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -40892,7 +41016,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2044726498376393062}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -40900,7 +41024,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.047, y: 0}
+  m_AnchoredPosition: {x: -0.041583568, y: 0}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &5455690546706882340
@@ -40926,7 +41050,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -40946,7 +41070,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &3579513661924463905
 MonoBehaviour:
@@ -40968,12 +41092,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'PULPIT ROCK
-
-'
+  m_text: "\u30D7\u30EC\u30FC\u30B1\u30B9\u30C8\u30FC\u30EC\u30F3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -40997,15 +41119,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -41036,7 +41158,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.954222, y: 2.4935334, z: 9.9522705, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -41055,6 +41177,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8715211153586270219}
   - component: {fileID: 1736451582480416335}
+  - component: {fileID: 4765885567531635176}
   m_Layer: 0
   m_Name: TROLLHOLMSUND
   m_TagString: Untagged
@@ -41123,7 +41246,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
-  m_Color: {r: 0.94117653, g: 0.94117653, b: 0.94117653, a: 1}
+  m_Color: {r: 0.9411765, g: 0.9411765, b: 0.9411765, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
@@ -41133,6 +41256,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &4765885567531635176
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2049001329967292121}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &2188398144147007284
 GameObject:
   m_ObjectHideFlags: 0
@@ -41159,7 +41294,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2188398144147007284}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -41193,7 +41328,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -41213,7 +41348,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &8301427916260966685
 MonoBehaviour:
@@ -41235,12 +41370,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'FOLGEFONNA
-
-'
+  m_text: "\u30D5\u30A9\u30EB\u30B2\u30D5\u30A9\u30F3\u30CA"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -41264,15 +41397,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -41303,7 +41436,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.968063, y: 2.4935334, z: 9.964598, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -46182,7 +46315,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -46216,6 +46349,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4192839404200508416}
   - component: {fileID: 7348518550669802836}
+  - component: {fileID: 2381440720582148708}
   m_Layer: 0
   m_Name: TROLLTUNGA
   m_TagString: Untagged
@@ -46294,6 +46428,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &2381440720582148708
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2372936140416152926}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &2544235131892187213
 GameObject:
   m_ObjectHideFlags: 0
@@ -51164,7 +51310,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -51247,7 +51393,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2864746512782850437}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -51281,7 +51427,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 8801818513679231435, guid: 17706838774614f458fa69d0b41f0005, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -51301,7 +51447,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &4549880593111217355
 MonoBehaviour:
@@ -51323,12 +51469,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'OSLO
-
-'
+  m_text: "\u5965\u65AF\u9646"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 17706838774614f458fa69d0b41f0005, type: 2}
+  m_sharedMaterial: {fileID: 8801818513679231435, guid: 17706838774614f458fa69d0b41f0005, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -51352,15 +51496,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -51391,7 +51535,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.982546, y: 2.4958346, z: 9.97899, w: 2.4951947}
+  m_margin: {x: 9.982694, y: 2.4935334, z: 9.979034, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -51426,7 +51570,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2910392658214868905}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -51434,7 +51578,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.067, y: 0}
+  m_AnchoredPosition: {x: -0.09033324, y: 0.12416646}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &859572979205582809
@@ -51460,7 +51604,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -51480,7 +51624,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &5822591960948520847
 MonoBehaviour:
@@ -51502,12 +51646,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'ROCK ART IN ALTA
-
-'
+  m_text: "\u041D\u0430\u0441\u043A\u0430\u043B\u044C\u043D\u044B\u0435 \u0440\u0438\u0441\u0443\u043D\u043A\u0438
+    \u0432 \u0410\u043B\u044C\u0442\u0435"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
+  m_sharedMaterial: {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -51531,15 +51674,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -51570,7 +51713,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.953351, y: 2.492198, z: 9.9480295, w: 2.4854848}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -51605,7 +51748,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2914396822870063224}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -51639,7 +51782,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -51659,7 +51802,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &7077819160596680341
 MonoBehaviour:
@@ -51681,12 +51824,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'NORTHERN LIGHTS CATHEDRAL
-
-'
+  m_text: "Cath\xE9drale des aurores bor\xE9ales"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
+  m_sharedMaterial: {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -51710,15 +51851,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -51749,7 +51890,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.936564, y: 2.4958346, z: 9.938993, w: 2.4951947}
+  m_margin: {x: 9.931822, y: 2.4935334, z: 9.933445, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -51768,6 +51909,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2884700524998370003}
   - component: {fileID: 6761683533160542091}
+  - component: {fileID: 1389162383387064111}
   m_Layer: 0
   m_Name: SWORDS IN ROCK
   m_TagString: Untagged
@@ -51846,6 +51988,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &1389162383387064111
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2963921613054018885}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &2990487306859927341
 GameObject:
   m_ObjectHideFlags: 0
@@ -56716,7 +56870,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -61676,7 +61830,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -61710,6 +61864,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4382693237872885795}
   - component: {fileID: 6327255695009686222}
+  - component: {fileID: 7661929275340536833}
   m_Layer: 0
   m_Name: OSLO
   m_TagString: Untagged
@@ -61788,6 +61943,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &7661929275340536833
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3161480737930638053}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &3247087997594686483
 GameObject:
   m_ObjectHideFlags: 0
@@ -61814,7 +61981,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3247087997594686483}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -61848,7 +62015,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -61868,7 +62035,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &6003493066738102329
 MonoBehaviour:
@@ -61890,10 +62057,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "GL\xC5PEN LIGHTHOUSE\n"
+  m_text: "Latarnia morska Gl\xE5pen"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
+  m_sharedMaterial: {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -61917,15 +62084,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -61956,7 +62123,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.9533415, y: 2.4935334, z: 9.951039, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -61975,6 +62142,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1960604902596337022}
   - component: {fileID: 1752242024871352877}
+  - component: {fileID: 4022333754082394777}
   m_Layer: 0
   m_Name: "KJEUNGSKJ\xC6R LIGHTHOUSE"
   m_TagString: Untagged
@@ -62053,6 +62221,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &4022333754082394777
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3277282747926240588}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &3311264390325126758
 GameObject:
   m_ObjectHideFlags: 0
@@ -62129,6 +62309,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4541879026021479918}
   - component: {fileID: 8217950509925528254}
+  - component: {fileID: 6822821062422818120}
   m_Layer: 0
   m_Name: BERGEN
   m_TagString: Untagged
@@ -62197,7 +62378,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
-  m_Color: {r: 0.94117653, g: 0.94117653, b: 0.94117653, a: 1}
+  m_Color: {r: 0.9411765, g: 0.9411765, b: 0.9411765, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
@@ -62207,6 +62388,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &6822821062422818120
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3465666975682631933}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &3467568292915558891
 GameObject:
   m_ObjectHideFlags: 0
@@ -67077,7 +67270,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -67127,7 +67320,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3561901488457599957}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -67161,7 +67354,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -67181,7 +67374,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &6197410445995205476
 MonoBehaviour:
@@ -67203,12 +67396,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'TRONDHEIM
-
-'
+  m_text: "\u30C8\u30ED\u30F3\u30CF\u30A4\u30E0"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -67232,15 +67423,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -67271,7 +67462,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.970232, y: 2.4935334, z: 9.967088, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -67339,7 +67530,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3635904125487256117}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -67373,7 +67564,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 8801818513679231435, guid: 17706838774614f458fa69d0b41f0005, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -67393,7 +67584,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &1985026057607189627
 MonoBehaviour:
@@ -67415,12 +67606,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'ALTA
-
-'
+  m_text: "\u963F\u5C14\u5854"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 17706838774614f458fa69d0b41f0005, type: 2}
+  m_sharedMaterial: {fileID: 8801818513679231435, guid: 17706838774614f458fa69d0b41f0005, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -67444,15 +67633,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -67483,7 +67672,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.984136, y: 2.4958346, z: 9.982573, w: 2.4951947}
+  m_margin: {x: 9.98317, y: 2.4935334, z: 9.980772, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -67502,6 +67691,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4967156319543812562}
   - component: {fileID: 2482886873562166713}
+  - component: {fileID: 1628008298151756796}
   m_Layer: 0
   m_Name: STAVANGER
   m_TagString: Untagged
@@ -67580,6 +67770,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &1628008298151756796
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3662067611024724043}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &3679330393860994633
 GameObject:
   m_ObjectHideFlags: 0
@@ -72450,7 +72652,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -72583,6 +72785,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3597472426544640178}
   - component: {fileID: 7314892911089829798}
+  - component: {fileID: 3799328152372843442}
   m_Layer: 0
   m_Name: SEVEN SISTERS
   m_TagString: Untagged
@@ -72661,6 +72864,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &3799328152372843442
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3821638897893790460}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &3823654113969895649
 GameObject:
   m_ObjectHideFlags: 0
@@ -72671,6 +72886,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3738081425577163493}
   - component: {fileID: 7957282149305481512}
+  - component: {fileID: 7653360347852419457}
   m_Layer: 0
   m_Name: "TROMS\xD8"
   m_TagString: Untagged
@@ -72749,6 +72965,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &7653360347852419457
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3823654113969895649}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &3968057612271052627
 GameObject:
   m_ObjectHideFlags: 0
@@ -72775,7 +73003,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3968057612271052627}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -72809,7 +73037,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -72829,7 +73057,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &2634781010899969162
 MonoBehaviour:
@@ -72851,12 +73079,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'KRISTIANSAND
-
-'
+  m_text: "\u30AF\u30EA\u30B9\u30C1\u30E3\u30F3\u30B5\u30F3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -72880,15 +73106,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -72919,7 +73145,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.964272, y: 2.4935334, z: 9.961159, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -72954,7 +73180,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4146531171227116997}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -72962,7 +73188,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -0.16333163, y: 0.12708294}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &3775008074054771475
@@ -72988,7 +73214,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -73008,7 +73234,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &898092395573174034
 MonoBehaviour:
@@ -73030,12 +73256,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'ATLANTIC OCEAN ROAD
-
-'
+  m_text: "\u30A2\u30C8\u30E9\u30F3\u30C6\u30A3\u30C3\u30AF\u30FB\u30AA\u30FC\u30B7\u30E3\u30F3\u30FB\u30ED\u30FC\u30C9"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -73059,15 +73283,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -73098,7 +73322,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.945387, y: 2.4958346, z: 9.944443, w: 2.4951947}
+  m_margin: {x: 9.946731, y: 2.4935334, z: 9.938372, w: 2.4874463}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -73133,7 +73357,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4196027619446818015}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -73167,7 +73391,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -73187,7 +73411,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &8319409582212832870
 MonoBehaviour:
@@ -73209,12 +73433,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'TORGHATTEN
-
-'
+  m_text: "\u30C8\u30EB\u30AC\u30C3\u30C6\u30F3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -73238,15 +73460,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -73277,7 +73499,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.967902, y: 2.4935334, z: 9.965135, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -73329,6 +73551,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3244093024044665111}
   - component: {fileID: 5317138997412517759}
+  - component: {fileID: 6003550517428558361}
   m_Layer: 0
   m_Name: "GL\xC5PEN LIGHTHOUSE"
   m_TagString: Untagged
@@ -73407,6 +73630,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &6003550517428558361
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4275536115091959037}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &4371818622557488484
 GameObject:
   m_ObjectHideFlags: 0
@@ -78277,7 +78512,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -78311,6 +78546,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8187705657775965557}
   - component: {fileID: 6990827736419442417}
+  - component: {fileID: 5040473397394308039}
   m_Layer: 0
   m_Name: ARCTIC CATHEDRAL
   m_TagString: Untagged
@@ -78389,6 +78625,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &5040473397394308039
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4400196819869867574}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &4409494168563783592
 GameObject:
   m_ObjectHideFlags: 0
@@ -78399,6 +78647,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2479761180641476075}
   - component: {fileID: 8875831818364274969}
+  - component: {fileID: 620519524674923896}
   m_Layer: 0
   m_Name: SLETTNES LIGHTHOUSE
   m_TagString: Untagged
@@ -78477,6 +78726,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &620519524674923896
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4409494168563783592}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &4425035759251762090
 GameObject:
   m_ObjectHideFlags: 0
@@ -83347,7 +83608,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -83430,7 +83691,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4443262115640967364}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -83464,7 +83725,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -83484,7 +83745,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &2429875530583480744
 MonoBehaviour:
@@ -83506,12 +83767,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'BERGEN
-
-'
+  m_text: "\u30D9\u30EB\u30B2\u30F3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -83535,15 +83794,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -83574,7 +83833,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.974214, y: 2.4935334, z: 9.9742565, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -83642,7 +83901,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4524407460550089489}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -83676,7 +83935,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -83696,7 +83955,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &6571627075078139570
 MonoBehaviour:
@@ -83718,12 +83977,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'KJERAGBOLTEN
-
-'
+  m_text: "\u30B7\u30A7\u30E9\u30FC\u30B0\u30DC\u30EB\u30C6\u30F3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -83747,15 +84004,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -83786,7 +84043,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.962923, y: 2.4935334, z: 9.960118, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -83821,7 +84078,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4545248992531265269}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -83855,7 +84112,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 8801818513679231435, guid: 17706838774614f458fa69d0b41f0005, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -83875,7 +84132,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &801022345826912895
 MonoBehaviour:
@@ -83897,10 +84154,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "TROMS\xD8"
+  m_text: "\u7279\u7F57\u59C6\u745F"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 17706838774614f458fa69d0b41f0005, type: 2}
+  m_sharedMaterial: {fileID: 8801818513679231435, guid: 17706838774614f458fa69d0b41f0005, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -83924,15 +84181,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -83963,7 +84220,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.975394, y: 2.4958346, z: 9.974731, w: 2.4951947}
+  m_margin: {x: 9.975996, y: 2.4935334, z: 9.974538, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -84096,7 +84353,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4939439038735168966}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -84130,7 +84387,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -84150,7 +84407,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &669286660807341243
 MonoBehaviour:
@@ -84172,12 +84429,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'BRYGGEN
-
-'
+  m_text: "\u30D6\u30EA\u30C3\u30B2\u30F3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -84201,15 +84456,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -84240,7 +84495,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.975159, y: 2.4935334, z: 9.973143, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -84275,7 +84530,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5051217083034026117}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -84283,7 +84538,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.059, y: 0}
+  m_AnchoredPosition: {x: -0.075246245, y: 0}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &7045800937315165898
@@ -84309,7 +84564,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -84329,7 +84584,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &1451927161629467142
 MonoBehaviour:
@@ -84351,12 +84606,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'OSLO OPERA HOUSE
-
-'
+  m_text: "\u30AA\u30B9\u30ED\u30FB\u30AA\u30DA\u30E9\u30CF\u30A6\u30B9"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -84380,15 +84633,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -84419,7 +84672,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.949702, y: 2.4935334, z: 9.945466, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -89298,7 +89551,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -89332,6 +89585,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7148992439398409869}
   - component: {fileID: 5063893279668761361}
+  - component: {fileID: 1091512805377644101}
   m_Layer: 0
   m_Name: NIDAROS CATHEDRAL
   m_TagString: Untagged
@@ -89410,6 +89664,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &1091512805377644101
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5189639092651297854}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &5254652540128092595
 GameObject:
   m_ObjectHideFlags: 0
@@ -94280,7 +94546,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -94314,6 +94580,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5394370769397802676}
   - component: {fileID: 8641311792296564283}
+  - component: {fileID: 1247742340641704719}
   m_Layer: 0
   m_Name: ALTA
   m_TagString: Untagged
@@ -94392,6 +94659,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &1247742340641704719
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5277314319120903858}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &5329029793770488919
 GameObject:
   m_ObjectHideFlags: 0
@@ -94402,6 +94681,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4648863738348490982}
   - component: {fileID: 1751738009333860434}
+  - component: {fileID: 5865078615860696974}
   m_Layer: 0
   m_Name: "SVOLV\xC6R"
   m_TagString: Untagged
@@ -94418,7 +94698,7 @@ Transform:
   m_GameObject: {fileID: 5329029793770488919}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.00455, y: 0, z: 0}
   m_LocalScale: {x: 0.024, y: 0.023999995, z: 0.023999995}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -94474,12 +94754,24 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 2, y: 0.5}
+  m_Size: {x: 2.3789403, y: 0.5}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &5865078615860696974
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5329029793770488919}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &5424875549542769476
 GameObject:
   m_ObjectHideFlags: 0
@@ -94506,7 +94798,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5424875549542769476}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -94540,7 +94832,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -94560,7 +94852,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &4081352336421388627
 MonoBehaviour:
@@ -94582,12 +94874,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'TROLLTUNGA
-
-'
+  m_text: "\u30C8\u30ED\u30EB\u30C8\u30A5\u30F3\u30AC"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -94611,15 +94901,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -94650,7 +94940,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.96901, y: 2.4935334, z: 9.963919, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -99529,7 +99819,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -99621,7 +99911,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5533799319989779171}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -99655,7 +99945,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -99675,7 +99965,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &6623196172277576737
 MonoBehaviour:
@@ -99697,10 +99987,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "KJEUNGSKJ\xC6R LIGHTHOUSE\n"
+  m_text: "Latarnia morska Kjeungskj\xE6r"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
+  m_sharedMaterial: {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -99724,15 +100014,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -99763,7 +100053,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.943798, y: 2.4958346, z: 9.94138, w: 2.4951947}
+  m_margin: {x: 9.939437, y: 2.4935334, z: 9.937091, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -99784,7 +100074,7 @@ GameObject:
   - component: {fileID: 5666703299868869766}
   - component: {fileID: 3955424333486517782}
   m_Layer: 0
-  m_Name: JUTLAMANNEN_Text
+  m_Name: JOTUNHEIMEN_Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -99798,7 +100088,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5537050086823581818}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -99832,7 +100122,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -99852,7 +100142,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &3955424333486517782
 MonoBehaviour:
@@ -99874,12 +100164,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'JUTLAMANNEN
-
-'
+  m_text: "\u30E8\u30FC\u30C8\u30A5\u30F3\u30D8\u30A4\u30E1\u30F3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -99903,15 +100191,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -99942,7 +100230,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.962698, y: 2.4935334, z: 9.959734, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -100026,6 +100314,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5167671100424506758}
   - component: {fileID: 9174585298388671937}
+  - component: {fileID: 6498349423285993514}
   m_Layer: 0
   m_Name: TORGHATTEN
   m_TagString: Untagged
@@ -100104,6 +100393,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &6498349423285993514
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5730300711626311421}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &5745012709737880882
 GameObject:
   m_ObjectHideFlags: 0
@@ -100114,6 +100415,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7380463450184643547}
   - component: {fileID: 1022411253360031527}
+  - component: {fileID: 3528731525207365130}
   m_Layer: 0
   m_Name: TRONDHEIM
   m_TagString: Untagged
@@ -100192,6 +100494,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &3528731525207365130
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5745012709737880882}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &5775992177545182783
 GameObject:
   m_ObjectHideFlags: 0
@@ -100202,6 +100516,7 @@ GameObject:
   m_Component:
   - component: {fileID: 41095994384556372}
   - component: {fileID: 4706881123912769378}
+  - component: {fileID: 8588676508586506712}
   m_Layer: 0
   m_Name: KJERAGBOLTEN
   m_TagString: Untagged
@@ -100270,7 +100585,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
-  m_Color: {r: 0.94117653, g: 0.94117653, b: 0.94117653, a: 1}
+  m_Color: {r: 0.9411765, g: 0.9411765, b: 0.9411765, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
@@ -100280,6 +100595,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &8588676508586506712
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5775992177545182783}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &5825977126972641408
 GameObject:
   m_ObjectHideFlags: 0
@@ -105150,7 +105477,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -105241,7 +105568,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5900173764645075383}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -105275,7 +105602,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -105295,7 +105622,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &6118004533611927341
 MonoBehaviour:
@@ -105317,10 +105644,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: JUTLAMANNEN
+  m_text: "\u30E6\u30FC\u30C8\u30E9\u30DE\u30F3\u30CD\u30F3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -105344,15 +105671,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -105383,7 +105710,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.964054, y: 2.4935334, z: 9.961635, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -105435,6 +105762,7 @@ GameObject:
   m_Component:
   - component: {fileID: 334279991889585191}
   - component: {fileID: 2401497568152005921}
+  - component: {fileID: 4731202790541623522}
   m_Layer: 0
   m_Name: FOLGEFONNA
   m_TagString: Untagged
@@ -105503,7 +105831,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
-  m_Color: {r: 0.94117653, g: 0.94117653, b: 0.94117653, a: 1}
+  m_Color: {r: 0.9411765, g: 0.9411765, b: 0.9411765, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
@@ -105513,6 +105841,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &4731202790541623522
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5988621575065791225}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &6059701055568011043
 GameObject:
   m_ObjectHideFlags: 0
@@ -110383,7 +110723,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -110417,6 +110757,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7947475037795191070}
   - component: {fileID: 1615757479166094096}
+  - component: {fileID: 7567406061281204861}
   m_Layer: 0
   m_Name: "\xC5LESUND"
   m_TagString: Untagged
@@ -110495,6 +110836,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &7567406061281204861
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6117997877566362941}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &6189273056254777926
 GameObject:
   m_ObjectHideFlags: 0
@@ -110521,7 +110874,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6189273056254777926}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -110529,7 +110882,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.015, y: 0}
+  m_AnchoredPosition: {x: -0.11083224, y: 0.18458325}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &5031992854154341441
@@ -110555,7 +110908,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -110575,7 +110928,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &2991470142795233483
 MonoBehaviour:
@@ -110597,12 +110950,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'BORGUND STAVE CHURCH
-
-'
+  m_text: "\xC9glise en bois debout de Borgund"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
+  m_sharedMaterial: {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -110626,15 +110977,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -110665,7 +111016,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.947399, y: 2.4958346, z: 9.946943, w: 2.4951947}
+  m_margin: {x: 9.957959, y: 2.4927335, z: 9.952198, w: 2.4832284}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -110700,7 +111051,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6194925023283500592}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -110708,7 +111059,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.036, y: 0}
+  m_AnchoredPosition: {x: -0.05016699, y: 0}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &6833386491905376627
@@ -110734,7 +111085,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -110754,7 +111105,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &8482912820595560438
 MonoBehaviour:
@@ -110776,12 +111127,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'SVARTISEN
-
-'
+  m_text: "\u30B9\u30F4\u30A1\u30EB\u30C6\u30A3\u30BB\u30F3\u6C37\u6CB3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -110805,15 +111154,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -110844,7 +111193,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.96182, y: 2.4935334, z: 9.959487, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -110879,7 +111228,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6214953267758797656}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -110913,7 +111262,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -110933,7 +111282,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &6702854192009249890
 MonoBehaviour:
@@ -110955,12 +111304,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'SLETTNES LIGHTHOUSE
-
-'
+  m_text: Latarnia morska Slettnes
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
+  m_sharedMaterial: {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -110984,15 +111331,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -111023,7 +111370,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.947877, y: 2.4958346, z: 9.949618, w: 2.4951947}
+  m_margin: {x: 9.946736, y: 2.4935334, z: 9.94735, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -111058,7 +111405,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6334576054886052866}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -111092,7 +111439,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -111112,7 +111459,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &8759727638324745446
 MonoBehaviour:
@@ -111134,12 +111481,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'STAVANGER
-
-'
+  m_text: "\u30B9\u30BF\u30F4\u30A1\u30F3\u30B2\u30EB"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -111163,15 +111508,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -111202,7 +111547,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.970324, y: 2.4958346, z: 9.96807, w: 2.4951947}
+  m_margin: {x: 9.970321, y: 2.4935334, z: 9.967595, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -116081,7 +116426,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -116131,7 +116476,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6424024271747985448}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -116139,7 +116484,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.047, y: 0}
+  m_AnchoredPosition: {x: -0.23658249, y: 0}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &1474158026558355388
@@ -116165,7 +116510,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -116185,7 +116530,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &660241204223162537
 MonoBehaviour:
@@ -116207,10 +116552,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "SVOLV\xC6R\n"
+  m_text: "\u30B9\u30F4\u30A9\u30EB\u30F4\u30A1\u30FC\u30EB"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -116234,15 +116579,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -116273,7 +116618,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.975365, y: 2.4958346, z: 9.972989, w: 2.4951947}
+  m_margin: {x: 9.975477, y: 2.4935334, z: 9.96309, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -116308,7 +116653,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6475688991186422401}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -116342,7 +116687,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -116362,7 +116707,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &5236204051746472894
 MonoBehaviour:
@@ -116384,12 +116729,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'SWORDS IN ROCK
-
-'
+  m_text: "\xC9p\xE9es dans le rocher"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
+  m_sharedMaterial: {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -116413,15 +116756,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -116452,7 +116795,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.952253, y: 2.4935334, z: 9.952204, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -121397,7 +121740,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -121501,6 +121844,7 @@ GameObject:
   m_Component:
   - component: {fileID: 868079933573826979}
   - component: {fileID: 7132996582668455365}
+  - component: {fileID: 5336875632369719947}
   m_Layer: 0
   m_Name: LINDESNES LIGHTHOUSE
   m_TagString: Untagged
@@ -121579,6 +121923,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &5336875632369719947
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6909084851313516978}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &7102659122219565423
 GameObject:
   m_ObjectHideFlags: 0
@@ -121589,6 +121945,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3130534751220958562}
   - component: {fileID: 8413480339470976644}
+  - component: {fileID: 2493400148815830266}
   m_Layer: 0
   m_Name: BEISFJORDBGUBBEN
   m_TagString: Untagged
@@ -121657,7 +122014,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
-  m_Color: {r: 0.94117653, g: 0.94117653, b: 0.94117653, a: 1}
+  m_Color: {r: 0.9411765, g: 0.9411765, b: 0.9411765, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
@@ -121667,6 +122024,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &2493400148815830266
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7102659122219565423}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &7122139760408150393
 GameObject:
   m_ObjectHideFlags: 0
@@ -121693,7 +122062,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7122139760408150393}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -121727,7 +122096,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -121747,7 +122116,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &9090476230587059859
 MonoBehaviour:
@@ -121769,12 +122138,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'NIDAROS CATHEDRAL
-
-'
+  m_text: "Cath\xE9drale de Nidaros"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
+  m_sharedMaterial: {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -121798,15 +122165,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -121837,7 +122204,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.947202, y: 2.4958346, z: 9.942079, w: 2.4951947}
+  m_margin: {x: 9.952636, y: 2.4935334, z: 9.948827, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -121895,6 +122262,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6122098934138931285}
   - component: {fileID: 3508426920555075426}
+  - component: {fileID: 813919305629125351}
   m_Layer: 0
   m_Name: BRYGGEN
   m_TagString: Untagged
@@ -121963,7 +122331,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
-  m_Color: {r: 0.94117653, g: 0.94117653, b: 0.94117653, a: 1}
+  m_Color: {r: 0.93962264, g: 0.9411765, b: 0.9411765, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
@@ -121973,6 +122341,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &813919305629125351
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7341311391101125842}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &7401236355223017995
 GameObject:
   m_ObjectHideFlags: 0
@@ -126843,7 +127223,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -126920,7 +127300,15 @@ MonoBehaviour:
   - {fileID: 7250005318746354753}
   - {fileID: 6773813227626317688}
   - {fileID: 5526594834094408739}
-  firstButton: {fileID: 0}
+  citiesButton: {fileID: 0}
+  architectureButton: {fileID: 0}
+  coastButton: {fileID: 0}
+  natureButton: {fileID: 0}
+  normalColor: {r: 1, g: 1, b: 1, a: 1}
+  citiesSelectedColor: {r: 0, g: 0, b: 0, a: 0}
+  architectureSelectedColor: {r: 0, g: 0, b: 0, a: 0}
+  coastSelectedColor: {r: 0, g: 0, b: 0, a: 0}
+  natureSelectedColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1 &7503392334472593102
 GameObject:
   m_ObjectHideFlags: 0
@@ -126980,7 +127368,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7558102720984259311}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -127014,7 +127402,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -127034,7 +127422,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &1615896957625912010
 MonoBehaviour:
@@ -127056,12 +127444,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'SEVEN SISTERS
-
-'
+  m_text: Sieben Schwestern
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
+  m_sharedMaterial: {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -127085,15 +127471,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -127124,7 +127510,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.963128, y: 2.4935334, z: 9.959732, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -127191,7 +127577,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7653801453328781866}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -127225,7 +127611,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -127245,7 +127631,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &3070762321382609297
 MonoBehaviour:
@@ -127267,12 +127653,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'LINDESNES LIGHTHOUSE
-
-'
+  m_text: Latarnia morska Lindesnes
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
+  m_sharedMaterial: {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -127296,15 +127680,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -127335,7 +127719,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.946645, y: 2.4958346, z: 9.946119, w: 2.4951947}
+  m_margin: {x: 9.945452, y: 2.4935334, z: 9.945288, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -127370,7 +127754,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7680049488265424372}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -127404,7 +127788,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -127424,7 +127808,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &8615882262080598968
 MonoBehaviour:
@@ -127446,10 +127830,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: BEISFJORDBGUBBEN
+  m_text: "\u30D9\u30A4\u30B9\u30D5\u30A3\u30E8\u30EB\u30C9\u30B0\u30C3\u30D9\u30F3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -127473,15 +127857,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -127512,7 +127896,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.952118, y: 2.4935334, z: 9.952434, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -127547,7 +127931,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7696144229498003416}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -127581,7 +127965,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -127601,7 +127985,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &3448511870470612290
 MonoBehaviour:
@@ -127623,10 +128007,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\xC5LESUND\n"
+  m_text: "\u30AA\u30FC\u30EC\u30B9\u30F3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -127650,15 +128034,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -127689,7 +128073,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.974074, y: 2.4958346, z: 9.972382, w: 2.4951947}
+  m_margin: {x: 9.973725, y: 2.4935334, z: 9.971876, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -132568,7 +132952,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -137462,7 +137846,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -142356,7 +142740,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -147250,7 +147634,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -152210,7 +152594,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -152277,6 +152661,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8246359462354108606}
   - component: {fileID: 8632266053236736739}
+  - component: {fileID: 92074995392882757}
   m_Layer: 0
   m_Name: NORTHERN LIGHTS CATHEDRAL
   m_TagString: Untagged
@@ -152355,6 +152740,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &92074995392882757
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8137317147126412212}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &8270152264223851921
 GameObject:
   m_ObjectHideFlags: 0
@@ -152381,7 +152778,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8270152264223851921}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -152415,7 +152812,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -152435,7 +152832,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &7297967329706681423
 MonoBehaviour:
@@ -152457,12 +152854,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'TROLLHOLMSUND
-
-'
+  m_text: "\u30C8\u30ED\u30FC\u30EB\u30DB\u30EB\u30E0\u30B9\u30F3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
+  m_sharedMaterial: {fileID: 913005042416840012, guid: f7bb96a67e50e3d459dc6e339167f8a5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -152486,15 +152881,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -152525,7 +152920,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.968286, w: 2.4951947}
+  m_margin: {x: 9.952056, y: 2.4935334, z: 9.962564, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -157404,7 +157799,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -162397,7 +162792,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -167291,7 +167686,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -172218,7 +172613,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -177112,7 +177507,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -182006,7 +182401,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -182040,6 +182435,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7156890920998211384}
   - component: {fileID: 224030131202849122}
+  - component: {fileID: 8985346102186449985}
   m_Layer: 0
   m_Name: BORGUND STAVE CHURCH
   m_TagString: Untagged
@@ -182056,7 +182452,7 @@ Transform:
   m_GameObject: {fileID: 8861219627774712396}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.0023, y: -0, z: -0.00443}
   m_LocalScale: {x: 0.024, y: 0.023999995, z: 0.023999995}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -182112,12 +182508,24 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 4.4, y: 0.5}
+  m_Size: {x: 3.5472221, y: 0.9619493}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &8985346102186449985
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8861219627774712396}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &9008952280493296177
 GameObject:
   m_ObjectHideFlags: 0
@@ -182128,6 +182536,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7115612348202299566}
   - component: {fileID: 5288121539062680474}
+  - component: {fileID: 4356550440879160362}
   m_Layer: 0
   m_Name: KRISTIANSAND
   m_TagString: Untagged
@@ -182206,6 +182615,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!210 &4356550440879160362
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9008952280493296177}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
 --- !u!1 &9024391733923951027
 GameObject:
   m_ObjectHideFlags: 0
@@ -187076,7 +187497,7 @@ ParticleSystemRenderer:
   m_CameraVelocityScale: 0
   m_VelocityScale: 0
   m_LengthScale: 2
-  m_SortingFudge: 0
+  m_SortingFudge: -1
   m_NormalDirection: 1
   m_ShadowBias: 0
   m_RenderAlignment: 2
@@ -187126,7 +187547,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9113168803213185769}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.030769229}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 38.461536, y: 38.461536, z: 38.461536}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -187160,7 +187581,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  - {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -187180,7 +187601,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &5532869398896811842
 MonoBehaviour:
@@ -187202,12 +187623,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'ARCTIC CATHEDRAL
-
-'
+  m_text: Arctische kathedraal
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
-  m_sharedMaterial: {fileID: 6458393858072944228, guid: c92869ebbb05c4a42be3d5d9ec19e097, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
+  m_sharedMaterial: {fileID: 1832608491539281831, guid: b670eb7def4c6134eb5e54260466f1d1, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -187231,15 +187650,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.1
-  m_fontSizeBase: 0.1
+  m_fontSize: 0.07
+  m_fontSizeBase: 0.07
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 16
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -187270,7 +187689,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 9.959375, y: 2.4958346, z: 9.956064, w: 2.4951947}
+  m_margin: {x: 9.956575, y: 2.4935334, z: 9.955314, w: 2.4938624}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0

@@ -14,9 +14,21 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Immersal_Scene/Yggdrasil_ImmersalNoAR_Scene.unity
     guid: c813441a5d73abf488d33a404b259c76
-  - enabled: 1
+  - enabled: 0
     path: Assets/Immersal_Scene/Table_Immersal_Scene.unity
     guid: 9928a5d528ff11d42ae9c6e41899dc02
+  - enabled: 0
+    path: Assets/Immersal_Scene/Table_Immersal_SceneHome.unity
+    guid: 4d0575630801d25459d6b07f00655827
+  - enabled: 1
+    path: Assets/Immersal_Scene/Table_Immersal_SceneWork.unity
+    guid: f4f3ef4249464614f985813551921206
+  - enabled: 0
+    path: Assets/NightScene.unity
+    guid: cc072785d4e8e7345b55890bef610e68
+  - enabled: 0
+    path: Assets/Immersal_Scene/Table_Immersal_SceneNoAR.unity
+    guid: a76afe2fb9b391948934e115f18ef884
   m_configObjects:
     Niantic.Lightship.AR.LightshipSettings: {fileID: 11400000, guid: 05b0489c7d3114fe3b5a5321c06a66dd, type: 2}
     Niantic.Lightship.AR.NSDKNsdkSettings: {fileID: 0}

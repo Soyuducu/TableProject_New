@@ -7,6 +7,10 @@ TagManager:
   - Cube
   - DummyRoot
   - Missile
+  - city
+  - arch
+  - coast
+  - nature
   layers:
   - Default
   - TransparentFX

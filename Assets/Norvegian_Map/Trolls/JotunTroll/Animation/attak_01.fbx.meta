@@ -57,15 +57,7 @@ ModelImporter:
       mirror: 0
       bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
       curves: []
-      events:
-      - time: 0.17058617
-        functionName: audscrin
-        data: 
-        objectReferenceParameter: {fileID: 11500000, guid: d4cd442984c34ce4eb3c62034eeda7bb,
-          type: 3}
-        floatParameter: 0
-        intParameter: 0
-        messageOptions: 0
+      events: []
       transformMask: []
       maskType: 3
       maskSource: {instanceID: 0}
@@ -349,8 +341,7 @@ ModelImporter:
     - name: mixamorig:LeftHandIndex4
       parentName: mixamorig:LeftHandIndex3
       position: {x: -0.000065434986, y: 0.037052862, z: -6.097453e-10}
-      rotation: {x: -0.000000059604645, y: 0.000000057956232, z: 0.000000029244433,
-        w: 1}
+      rotation: {x: -0.000000059604645, y: 0.000000057956232, z: 0.000000029244433, w: 1}
       scale: {x: 0.99999994, y: 0.9999998, z: 1.0000001}
     - name: mixamorig:LeftHandMiddle1
       parentName: mixamorig:LeftHand
@@ -410,8 +401,7 @@ ModelImporter:
     - name: mixamorig:LeftHandPinky4
       parentName: mixamorig:LeftHandPinky3
       position: {x: 0.00016779301, y: 0.028086437, z: 6.197544e-10}
-      rotation: {x: 0.00000004470347, y: -0.0000000057093934, z: 0.000000007357925,
-        w: 1}
+      rotation: {x: 0.00000004470347, y: -0.0000000057093934, z: 0.000000007357925, w: 1}
       scale: {x: 0.9999991, y: 0.9999992, z: 0.999999}
     - name: mixamorig:RightShoulder
       parentName: mixamorig:Spine2
@@ -471,8 +461,7 @@ ModelImporter:
     - name: mixamorig:RightHandIndex4
       parentName: mixamorig:RightHandIndex3
       position: {x: 0.0002280848, y: 0.034654662, z: 4.671815e-10}
-      rotation: {x: 0.00000008940694, y: -0.0000000060185257, z: 0.000000014562267,
-        w: 1}
+      rotation: {x: 0.00000008940694, y: -0.0000000060185257, z: 0.000000014562267, w: 1}
       scale: {x: 1.0000029, y: 1.0000038, z: 1.0000019}
     - name: mixamorig:RightHandMiddle1
       parentName: mixamorig:RightHand
@@ -492,8 +481,7 @@ ModelImporter:
     - name: mixamorig:RightHandMiddle4
       parentName: mixamorig:RightHandMiddle3
       position: {x: 0.000017562306, y: 0.04181106, z: 2.1933319e-10}
-      rotation: {x: 0.000000052154046, y: 0.000000032931215, z: 0.000000043649422,
-        w: 1}
+      rotation: {x: 0.000000052154046, y: 0.000000032931215, z: 0.000000043649422, w: 1}
       scale: {x: 1.0000018, y: 1.0000051, z: 1.0000018}
     - name: mixamorig:RightHandRing1
       parentName: mixamorig:RightHand
@@ -617,8 +605,7 @@ ModelImporter:
     hasTranslationDoF: 0
     hasExtraRoot: 1
     skeletonHasParents: 1
-  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 9e9ab35f2d595214c95c5262510362cb,
-    type: 3}
+  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 9e9ab35f2d595214c95c5262510362cb, type: 3}
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1

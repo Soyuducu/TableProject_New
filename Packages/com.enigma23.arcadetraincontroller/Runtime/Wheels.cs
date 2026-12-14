@@ -52,6 +52,7 @@ namespace e23.TrainController
 
         protected virtual void SpinWheels()
         {
+            if (_wheelRadii == null) { return; }
             for (int i = 0; i < _wheelRadii.Count; i++)
             {
                 float distanceTraveled = _trainBehaviour.CurrentSpeed * Time.deltaTime;

@@ -10,7 +10,7 @@ public class DistanceCulling : MonoBehaviour
     {
         Camera camera = GetComponent<Camera>();
         float[] distances = camera.layerCullDistances;
-        camera.layerCullSpherical = true;
+        //camera.layerCullSpherical = true;
         distances[LayerMask.NameToLayer("Trees")] = 1;
         distances[LayerMask.NameToLayer("Trolls")] = 0.5f;
         camera.layerCullDistances = distances;
