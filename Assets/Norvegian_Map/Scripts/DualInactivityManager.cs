@@ -1,14 +1,12 @@
 using System.Collections;
-using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class DualInactivityManager : MonoBehaviour
 {
 
-    [Header("Debug")]
-    //[SerializeField] private TMP_Text debugText;
-    private float currentAccelerationChange;
+    [SerializeField] private TabletPowerManager tabletPower = new TabletPowerManager();
+    public TabletPowerManager Power => tabletPower;
 
     [Header("References")]
     [SerializeField]
@@ -55,6 +53,8 @@ public class DualInactivityManager : MonoBehaviour
 
     private Vector3 lastAcceleration;
     private bool hasAccelerationSample;
+    private float nextPowerCheck;
+    private bool onPower;
 
 
     private void OnEnable()
@@ -100,6 +100,11 @@ public class DualInactivityManager : MonoBehaviour
         Screen.sleepTimeout = SleepTimeout.NeverSleep;
 
         inactivityTimer = 0f;
+        if (tabletPower.Configured)
+        {
+            onPower = IsConnectedToPower();
+            tabletPower.Start(onPower);
+        }
 
         lastAcceleration = Input.acceleration;
         hasAccelerationSample = true;
@@ -111,10 +116,44 @@ public class DualInactivityManager : MonoBehaviour
         if (isRestarting)
             return;
 
-        UpdateInactivityTimer();
+        bool interacting = HasUserInteraction();
+        if (tabletPower.Configured)
+        {
+            if (Time.unscaledTime >= nextPowerCheck)
+            {
+                onPower = IsConnectedToPower();
+                nextPowerCheck = Time.unscaledTime + 0.2f;
+            }
+
+            if (tabletPower.IsSleeping)
+            {
+                if (!interacting && onPower && !tabletPower.MovedFromDock())
+                    return;
+
+                WakeTablet();
+            }
+            tabletPower.UpdateBrightness();
+        }
+
+        UpdateInactivityTimer(interacting);
         UpdateLocalizationTimer();
-        UpdateDockTimer();
-        //UpdateDebugText();
+        UpdateDockTimer(interacting);
+    }
+
+    private void WakeTablet()
+    {
+        if (!tabletPower.IsSleeping)
+            return;
+
+        inactivityTimer = 0f;
+        dockTimer = 0f;
+        stillnessTimer = 0f;
+        tabletPower.Wake();
+    }
+
+    private void OnDestroy()
+    {
+        tabletPower.Dispose();
     }
 
 
@@ -122,9 +161,9 @@ public class DualInactivityManager : MonoBehaviour
     // 15 МИНУТ БЕЗ КАСАНИЙ
     // =====================================================
 
-    private void UpdateInactivityTimer()
+    private void UpdateInactivityTimer(bool interacting)
     {
-        if (HasUserInteraction())
+        if (interacting)
         {
             inactivityTimer = 0f;
             return;
@@ -157,12 +196,11 @@ public class DualInactivityManager : MonoBehaviour
         {
             lastAcceleration = currentAcceleration;
             hasAccelerationSample = true;
-            currentAccelerationChange = 0f;
 
             return false;
         }
 
-        currentAccelerationChange = Vector3.Distance(
+        float currentAccelerationChange = Vector3.Distance(
             currentAcceleration,
             lastAcceleration
         );
@@ -171,41 +209,20 @@ public class DualInactivityManager : MonoBehaviour
 
         return currentAccelerationChange <= accelerationThreshold;
     }
-    /*private void UpdateDebugText()
+
+    private void UpdateDockTimer(bool interacting)
     {
-        if (debugText == null)
-            return;
-
-        Vector3 acceleration = Input.acceleration;
-
-        debugText.text =
-            $"ACCELERATION\n" +
-            $"X: {acceleration.x:F4}\n" +
-            $"Y: {acceleration.y:F4}\n" +
-            $"Z: {acceleration.z:F4}\n\n" +
-
-            $"Change: {currentAccelerationChange:F4}\n" +
-            $"Threshold: {accelerationThreshold:F4}\n\n" +
-
-            $"Battery: {SystemInfo.batteryStatus}\n" +
-            $"Power: {IsConnectedToPower()}\n" +
-            $"Still: {currentAccelerationChange <= accelerationThreshold}\n\n" +
-
-            $"Dock: {dockTimer:F1} / {dockTimeout:F0} sec";
-    }*/
-    private void UpdateDockTimer()
-    {
-        // Проверяем стойку только после того,
-        // как приложение уже успешно локализовалось.
-        if (!localizationCompleted)
+        bool onFlags = tabletPower.Configured && tabletPower.ShowingFlags && !localizationAttemptActive;
+        if (isRestarting || (!localizationCompleted && !onFlags) ||
+            (tabletPower.Configured && interacting))
         {
             dockTimer = 0f;
             stillnessTimer = 0f;
             return;
         }
 
-        // Нет питания -> планшет точно не на зарядной стойке.
-        if (!IsConnectedToPower())
+        bool connected = tabletPower.Configured ? onPower : IsConnectedToPower();
+        if (!connected)
         {
             dockTimer = 0f;
             stillnessTimer = 0f;
@@ -234,6 +251,14 @@ public class DualInactivityManager : MonoBehaviour
 
         if (dockTimer >= dockTimeout)
         {
+            if (onFlags)
+            {
+                // A menu return may still be finishing the last localization task.
+                if (localizationGate == null || !localizationGate.IsStopping)
+                    tabletPower.Sleep();
+                return;
+            }
+
             RestartScene(
                 $"Планшет находится на зарядной стойке {dockTimeout} секунд"
             );
@@ -268,6 +293,8 @@ public class DualInactivityManager : MonoBehaviour
 
     private void BeginLocalizationAttempt()
     {
+        // A button event can run before Update on the first touch.
+        WakeTablet();
         localizationTimer = 0f;
 
         localizationSucceeded = false;
@@ -390,6 +417,18 @@ public class DualInactivityManager : MonoBehaviour
 
     private IEnumerator RestartRoutine()
     {
+        if (tabletPower.Configured && localizationGate != null && !tabletPower.IsSleeping)
+        {
+            // Do not start another localization while the old scene is being torn down.
+            localizationGate.enabled = false;
+            localizationGate.CancelAndStopLocalization();
+
+            // A stalled native task must not block the kiosk's recovery path indefinitely.
+            float deadline = Time.realtimeSinceStartup + 2f;
+            while (localizationGate.IsStopping && Time.realtimeSinceStartup < deadline)
+                yield return null;
+        }
+
         yield return Resources.UnloadUnusedAssets();
 
         System.GC.Collect();

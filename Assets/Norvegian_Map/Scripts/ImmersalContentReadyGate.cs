@@ -45,6 +45,7 @@ public class ImmersalContentReadyGate : MonoBehaviour, IDataProcessor<SceneUpdat
     public UnityEvent OnLocalizationStarted => onLocalizationStarted;
     public UnityEvent OnLocalizationCancelled => onLocalizationCancelled;
 
+    public bool IsStopping => _stopTask != null && !_stopTask.IsCompleted;
     public bool IsWaiting => _waiting || _starting;
     public bool HasTarget => _hasTarget;
     public UnityEvent OnContentReady => onContentReady;
@@ -132,7 +133,7 @@ public class ImmersalContentReadyGate : MonoBehaviour, IDataProcessor<SceneUpdat
         // The initial yield also ensures the coroutine handle has been assigned.
         yield return null;
 
-        while (_stopTask != null && !_stopTask.IsCompleted)
+        while (IsStopping)
             yield return null;
 
         if (_stopTask != null && (_stopTask.IsFaulted || _stopTask.IsCanceled))
@@ -142,6 +143,11 @@ public class ImmersalContentReadyGate : MonoBehaviour, IDataProcessor<SceneUpdat
             CancelWait();
             yield break;
         }
+
+        // In standby the SDK hierarchy stays inactive until the first fresh camera frame.
+        // Keep the normal instruction and localization timeout running while it wakes.
+        while (session != null && !session.gameObject.activeInHierarchy)
+            yield return null;
 
         ImmersalSDK sdk = null;
         try
